@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "anovakit"]
+	path = anovakit
+	url = https://github.com/elkronos/anovakit
 [submodule "featR"]
 	path = featR
 	url = https://github.com/elkronos/featr
